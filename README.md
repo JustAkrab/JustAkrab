@@ -31,7 +31,10 @@ I'm currently sharpening my skills in machine learning, system design, and appli
 
 ## Certifications
 
-- Microsoft Azure AI (AI/ML fundamentals)
+- **Microsoft Certified: Azure AI Engineer Associate** — Microsoft (Issued Jan 2026 · Expires Jan 2027)
+- **Microsoft Certified: Azure AI Fundamentals** — Microsoft (Issued Jun 2025 · Expires Jun 2026)
+- **Unreal Engine 5 Game Design** — ELVTR (Issued Dec 2024)
+- **ICC Internship in Japan Certificate** — Internship in Japan (Issued Jun 2023)
 
 ## Connect
 
