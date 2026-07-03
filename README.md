@@ -16,19 +16,18 @@ I'm currently sharpening my skills in machine learning, system design, and appli
 - **Cloud/AI Platforms:** Microsoft Azure AI (certified), Google Gemini / Vercel AI SDK
 - **Languages:** Python, C++, TypeScript/JavaScript
 - **Game Development:** Unreal Engine (C++ gameplay systems, AI agent behavior)
-- **Web Development:** Next.js, React, Supabase, Tailwind CSS
+- **Web Development:** Next.js, React, Firebase, Supabase, Tailwind CSS
 
-## Featured Projects
+## Pinned Projects
 
 | Project | Description |
 |---|---|
-| [Obstical-Assault](https://github.com/JustAkrab/Obstical-Assault) | Unreal Engine 5 platformer in development |
-| [cardify](https://github.com/JustAkrab/cardify) | AI-powered flashcard generator — turns YouTube videos, text, and PDFs into study decks using Google Gemini. |
-| [HelpMeAI (TubeAssist)](https://github.com/JustAkrab/HelpMeAI) | AI customer-support chatbot scoped to YouTube help topics, with streaming responses and persistent chat history. |
-| [2025aiproject3](https://github.com/JustAkrab/2025aiproject3) | Reinforcement learning: value iteration, tabular Q-learning, and deep Q-learning agents. |
-| [Fall2025-Project2AI](https://github.com/JustAkrab/Fall2025-Project2AI) | Adversarial search: minimax, alpha-beta pruning, and expectimax game-tree agents. |
-| [Fall2025-AIProject1-](https://github.com/JustAkrab/Fall2025-AIProject1-) | Search algorithms: DFS, BFS, UCS, and A* applied to pathfinding problems. |
 | [project5](https://github.com/JustAkrab/project5) | Two-layer neural network classifier built from scratch in PyTorch, trained on CIFAR-10. |
+| [HelpMeAI (TubeAssist)](https://github.com/JustAkrab/HelpMeAI) | AI customer-support chatbot scoped to YouTube help topics, streamed via Google Gemini with persistent Supabase-backed chat history. |
+| [InventoryManagement (PantryStash)](https://github.com/JustAkrab/InventoryManagement) | Full-stack pantry/inventory tracking app built with Next.js and Firebase. |
+| [Fall2025-AIProject1-](https://github.com/JustAkrab/Fall2025-AIProject1-) | Search algorithms: DFS, BFS, UCS, and A* applied to pathfinding problems. |
+| [Fall2025-Project2AI](https://github.com/JustAkrab/Fall2025-Project2AI) | Adversarial search: minimax, alpha-beta pruning, and expectimax game-tree agents. |
+| [justakrab.github.io](https://github.com/JustAkrab/justakrab.github.io) | Source for my personal portfolio site, live at [redaakrab.org](https://redaakrab.org). |
 
 ## Certifications
 
@@ -38,4 +37,4 @@ I'm currently sharpening my skills in machine learning, system design, and appli
 
 - LinkedIn: [reda-akrab](https://www.linkedin.com/in/reda-akrab/)
 - YouTube: [Channel](https://www.youtube.com/channel/UC2WoWc06wACjUwxiBPHUqYg)
-- Portfolio: [RedaAkrab.orgPortfolio](https://github.com/JustAkrab/RedaAkrab.orgPortfolio)
+- Portfolio: [redaakrab.org](https://redaakrab.org)
