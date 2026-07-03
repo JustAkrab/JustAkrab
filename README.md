@@ -22,7 +22,7 @@ I'm currently sharpening my skills in machine learning, system design, and appli
 
 | Project | Description |
 |---|---|
-| [Obstical-Assault](https://github.com/JustAkrab/Obstical-Assault) | Unreal Engine 5 platformer in development, including AI-driven agent/combat behavior systems. |
+| [Obstical-Assault](https://github.com/JustAkrab/Obstical-Assault) | Unreal Engine 5 platformer in development |
 | [cardify](https://github.com/JustAkrab/cardify) | AI-powered flashcard generator — turns YouTube videos, text, and PDFs into study decks using Google Gemini. |
 | [HelpMeAI (TubeAssist)](https://github.com/JustAkrab/HelpMeAI) | AI customer-support chatbot scoped to YouTube help topics, with streaming responses and persistent chat history. |
 | [2025aiproject3](https://github.com/JustAkrab/2025aiproject3) | Reinforcement learning: value iteration, tabular Q-learning, and deep Q-learning agents. |
